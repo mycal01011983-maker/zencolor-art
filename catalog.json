@@ -1,0 +1,10 @@
+[
+  {
+    "id": "peacock_mandala",
+    "title": "Royal Peacock",
+    "cat": "animals",
+    "vip": true,
+    "cost": 150,
+    "src": "https://raw.githubusercontent.com/mycal01011983-maker/zencolor-art/main/peacock_mandala.png"
+  }
+]
